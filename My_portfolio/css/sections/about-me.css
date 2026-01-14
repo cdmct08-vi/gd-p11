@@ -1,0 +1,104 @@
+.aboutMe__section {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* căn giữa ngang */
+  align-items: center; /* căn giữa dọc */
+  min-height: 100vh; /* 120px = chiều cao header */
+  position: relative;
+  padding-top: 120px; /* tạo khoảng cách với header */
+  box-sizing: border-box; /* tính padding vào min-height */
+}
+
+.aboutMe__container {
+  width: 70%;
+  max-width: 900px;
+  padding: 24px;
+  background-color: var(--p-680, #3b82f6);
+  border-radius: 2rem;
+  position: absolute; /* căn container theo viewport */
+  top: 80%; /* 50% từ trên xuống */
+  left: 50%; /* 50% từ trái sang */
+  transform: translate(-50%, -50%); /* căn giữa thật sự */
+}
+
+@media (max-width: 1440px) {
+  .aboutMe__container {
+    width: 60%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .aboutMe__container {
+    width: 80%;
+    padding: 32px;
+  }
+}
+
+.aboutMe__content_container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  border-radius: 3rem;
+  padding: 1.5rem 0;
+}
+
+.aboutMe__content_container h1 {
+  font-size: 2rem;
+  color: var(--p-600);
+}
+
+.aboutMe__content_container p {
+  font-size: 1rem; /* giảm text */
+  padding: 0 0.5rem; /* giảm padding ngang */
+  color: var(--n-600);
+}
+
+.CTA {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 90%;
+}
+
+.CTA a {
+  padding: 12px 12px;
+  width: 240px;
+  max-width: 80%;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.primaryButton {
+  color: white;
+  background-color: var(--p-600);
+  box-shadow: 0 3px 6px -1px hsla(var(--p-900-code), 0.2),
+    0 1px 2px hsla(var(--p-900-code), 0.5);
+}
+
+.primaryButton:hover {
+  background-color: var(--p-700);
+  box-shadow: 0 4px 8px hsla(var(--p-900-code), 0.2),
+    0 2px 4px hsla(var(--p-900-code), 0.3),
+    0 1px 2px hsla(var(--p-900-code), 0.5);
+}
+
+/* Outline Button */
+.outlineButton {
+  border: 1px solid var(--p-600);
+  color: var(--p-600);
+  background-color: transparent;
+}
+
+.outlineButton:hover {
+  box-shadow: 0 4px 8px hsla(var(--p-900-code), 0.1),
+    0 2px 4px hsla(var(--p-900-code), 0.3);
+}
